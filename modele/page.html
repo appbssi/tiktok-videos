@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1080 height=1920></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d',{willReadFrequently:true});
+const O='#FF8A1F',G='#0B8F55',D='#0C1F1A',W='#FFF8EC',F='Montserrat';
+const CUT=[0,3.5,8,13,17,21];
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const p=(t,s,d)=>cl((t-s)/d), out=v=>1-Math.pow(1-v,3), back=v=>{const k=1.7;return 1+(k+1)*Math.pow(v-1,3)+k*Math.pow(v-1,2)};
+function txt(s,X,Y,size,col,o={}){x.save();x.globalAlpha=o.a??1;x.translate(X,Y);x.scale(o.s??1,o.s??1);x.font=`${o.w||900} ${size}px ${F}`;x.textAlign=o.al||'left';x.textBaseline='alphabetic';x.fillStyle=col;x.fillText(s,0,0);x.restore();}
+function rise(s,X,Y,size,col,t,st,o={}){const k=out(p(t,st,.35));txt(s,X,Y+(1-k)*60,size,col,{...o,a:k});}
+function rr(X,Y,w,h,r,col){x.fillStyle=col;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill();}
+function bg(col,line,t){x.fillStyle=col;x.fillRect(0,0,1080,1920);x.strokeStyle=line;x.lineWidth=5;
+ // terrain vu de dessus, glisse lentement
+ const d=t*14;x.beginPath();x.arc(540,1700-d,300,0,7);x.stroke();x.beginPath();x.moveTo(0,1700-d);x.lineTo(1080,1700-d);x.stroke();}
+function ball(X,Y,r,a){x.save();x.translate(X,Y);x.rotate(a);x.fillStyle='#fff';x.beginPath();x.arc(0,0,r,0,7);x.fill();x.clip();x.fillStyle=D;
+ const pent=(R,cx,cy,o)=>{x.beginPath();for(let i=0;i<5;i++){const q=o+i*Math.PI*.4;x.lineTo(cx+R*Math.cos(q),cy+R*Math.sin(q));}x.closePath();x.fill();};
+ pent(r*.36,0,0,-Math.PI/2);x.strokeStyle=D;x.lineWidth=r*.07;
+ for(let i=0;i<5;i++){const q=-Math.PI/2+i*Math.PI*.4;x.beginPath();x.moveTo(r*.36*Math.cos(q),r*.36*Math.sin(q));x.lineTo(r*.75*Math.cos(q),r*.75*Math.sin(q));x.stroke();pent(r*.33,r*.98*Math.cos(q),r*.98*Math.sin(q),q+Math.PI);}
+ x.restore();x.strokeStyle=D;x.lineWidth=r*.07;x.beginPath();x.arc(X,Y,r,0,7);x.stroke();}
+function tag(n,t,bgc,fc){const k=out(p(t,0,.3));x.save();x.translate(-(1-k)*400,0);rr(80,250,270,92,46,bgc);txt('FAIT '+n,215,314,50,fc,{al:'center',w:800});x.restore();}
+const S=[
+t=>{bg(O,'rgba(255,255,255,.28)',t);
+ txt('En 2026, aucune',80,430,88,D,{w:800});txt('équipe africaine',80,535,88,D,{w:800});txt("n’a gagné autant de",80,640,82,D,{w:800});txt('points FIFA que…',80,745,88,D,{w:800});
+ const k=p(t,1.1,.3);if(k>0){const s=1+(1-out(k))*.8;x.save();x.globalAlpha=out(k);x.translate(80,1010);x.scale(s,s);x.font=`900 176px ${F}`;x.fillStyle='#fff';x.fillText('LA CÔTE',0,0);x.fillText("D’IVOIRE",0,175);x.restore();}
+ const b=Math.abs(Math.sin(t*3.3));ball(800,1560-b*160,95,t*3);},
+t=>{bg(D,'rgba(255,255,255,.09)',t);tag(1,t,O,D);
+ const v=76.34*out(p(t,.3,1.3));txt('+'+v.toFixed(2).replace('.',','),80,690,232,O,{s:.98});
+ rise('points au classement',80,810,74,W,t,.7,{w:800});rise('FIFA en un an',80,900,74,W,t,.85,{w:800});
+ const k=out(p(t,1.7,.45));rr(80,1040,860*k,190,28,G);if(k>.95){txt('La plus forte hausse',125,1120,62,'#fff',{w:800});txt("de toute l’Afrique",125,1194,62,'#fff',{w:800});}},
+t=>{bg(W,'rgba(11,143,85,.14)',t);tag(2,t,G,'#fff');
+ const n=Math.round(42-14*out(p(t,.7,1.9)));
+ txt(n+'e',80,640,310,D);rise('au classement mondial',80,740,68,D,t,.2,{w:800});
+ // escalier
+ const st=7,w=122,k=p(t,.7,1.9)*st;for(let i=0;i<st;i++){const h=(70+i*62)*out(p(t,.1+i*.05,.35));rr(80+i*w,1440-h,w-8,h,12,i<=6*out(p(t,.7,1.9))+.02&&t>.7?(i==6?O:G):'rgba(12,31,26,.16)');}
+ const e=cl(out(p(t,.7,1.9))*6,0,6),i=Math.floor(e),f=e-i,Y=1440-(70+e*62)-52-Math.sin(f*Math.PI)*70;ball(80+e*w+57,Y,50,e*1.5);
+ rise('42e fin 2025 : +14 places',80,1540,60,G,t,2.7);},
+t=>{bg(G,'rgba(255,255,255,.16)',t);tag(3,t,W,G);
+ rise('Et en Afrique ?',80,470,92,'#fff',t,.15,{w:800});
+ const a=out(p(t,.35,.4)),b=back(p(t,1.1,.5));
+ rr(80,1400-300*a,390,300*a,28,'rgba(255,255,255,.25)');if(a>.9){txt('7e',275,1300,150,'#fff',{al:'center'});txt('fin 2025',275,1060,54,'#fff',{al:'center',w:700});}
+ if(b>0){rr(510,1400-620*b,430,620*b,28,O);if(b>.9){txt('4e',725,1110,240,D,{al:'center'});txt('fin 2026',725,1330,60,D,{al:'center',w:800});}}
+ rise('3 rangs de mieux en un an',80,1510,60,'#fff',t,1.7,{w:800});},
+t=>{bg(O,'rgba(255,255,255,.28)',t);
+ rise('Les Éléphants',80,430,112,D,t,0);rise('dans le',80,550,112,D,t,.1);
+ const k=p(t,.35,.3);if(k>0)txt('TOP 20',80,800,238,'#fff',{a:out(k),s:1+(1-out(k))*.5});
+ rise('mondial en 2027 ?',80,920,90,D,t,.6);
+ const q=back(p(t,1.1,.35)),r=back(p(t,1.35,.35)),z=1+.03*Math.sin(t*8);
+ [[q,G,'OUI',285],[r,D,'NON',735]].forEach(([s,co,l,X])=>{if(s<=0)return;x.save();x.translate(X,1125);x.scale(s*z,s*z);rr(-205,-95,410,190,95,co);txt(l,0,38,108,'#fff',{al:'center'});x.restore();});
+ rise('Réponds en commentaire',80,1360,60,D,t,1.8,{w:800});
+ rise('Source : bilan FIFA, 21 décembre 2026',80,1440,38,D,t,2.1,{w:600});}];
+const COL=[O,D,W,G,O];
+window.draw=T=>{let i=0;while(i<4&&T>=CUT[i+1]-1e-6)i++;const t=T-CUT[i];S[i](t);
+ if(i&&t<.25){x.fillStyle=COL[i-1];const k=out(t/.25);x.fillRect(0,0,1080,1920*(1-k));}};
+window.grab=T=>{draw(T);return c.toDataURL('image/jpeg',.92)};
+</script>
