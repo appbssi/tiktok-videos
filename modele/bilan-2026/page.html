@@ -1,0 +1,58 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1080 height=1920></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d',{willReadFrequently:true});
+const O='#FF8A1F',G='#0B8F55',D='#0C1F1A',W='#FFF8EC',F='Montserrat';
+const CUT=[0,3,8,13,17.5,22];
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const p=(t,s,d)=>cl((t-s)/d), out=v=>1-Math.pow(1-v,3), back=v=>{const k=1.7;return 1+(k+1)*Math.pow(v-1,3)+k*Math.pow(v-1,2)};
+function txt(s,X,Y,size,col,o={}){x.save();x.globalAlpha=o.a??1;x.translate(X,Y);x.scale(o.s??1,o.s??1);x.font=`${o.w||900} ${size}px ${F}`;x.textAlign=o.al||'left';x.textBaseline='alphabetic';x.fillStyle=col;x.fillText(s,0,0);x.restore();}
+function rise(s,X,Y,size,col,t,st,o={}){const k=out(p(t,st,.35));txt(s,X,Y+(1-k)*60,size,col,{...o,a:k});}
+function rr(X,Y,w,h,r,col){x.fillStyle=col;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill();}
+function bg(col,line,t){x.fillStyle=col;x.fillRect(0,0,1080,1920);x.strokeStyle=line;x.lineWidth=5;
+ // terrain vu de dessus, glisse lentement
+ const d=t*14;x.beginPath();x.arc(540,1700-d,300,0,7);x.stroke();x.beginPath();x.moveTo(0,1700-d);x.lineTo(1080,1700-d);x.stroke();}
+function ball(X,Y,r,a){x.save();x.translate(X,Y);x.rotate(a);x.fillStyle='#fff';x.beginPath();x.arc(0,0,r,0,7);x.fill();x.clip();x.fillStyle=D;
+ const pent=(R,cx,cy,o)=>{x.beginPath();for(let i=0;i<5;i++){const q=o+i*Math.PI*.4;x.lineTo(cx+R*Math.cos(q),cy+R*Math.sin(q));}x.closePath();x.fill();};
+ pent(r*.36,0,0,-Math.PI/2);x.strokeStyle=D;x.lineWidth=r*.07;
+ for(let i=0;i<5;i++){const q=-Math.PI/2+i*Math.PI*.4;x.beginPath();x.moveTo(r*.36*Math.cos(q),r*.36*Math.sin(q));x.lineTo(r*.75*Math.cos(q),r*.75*Math.sin(q));x.stroke();pent(r*.33,r*.98*Math.cos(q),r*.98*Math.sin(q),q+Math.PI);}
+ x.restore();x.strokeStyle=D;x.lineWidth=r*.07;x.beginPath();x.arc(X,Y,r,0,7);x.stroke();}
+function tag(n,t,bgc,fc){const k=out(p(t,0,.3));x.save();x.translate(-(1-k)*400,0);rr(80,250,270,92,46,bgc);txt('FAIT '+n,215,314,50,fc,{al:'center',w:800});x.restore();}
+
+const Y='#FFC93C',N='#10231C';
+function conf(t,n){const co=[O,'#fff',Y,G];for(let i=0;i<n;i++){const q=(i*97.3)%1080,v=140+(i*53)%170,y=((i*211)%2100+t*v)%2100-90;x.save();x.translate(q+Math.sin(t*2+i)*24,y);x.rotate(t*2+i);x.fillStyle=co[i%4];x.fillRect(-11,-19,22,38);x.restore();}}
+function cal(n,d,m,t,bc,fc){const k=back(p(t,0,.4));x.save();x.translate(80,240);x.scale(k,k);rr(0,0,300,300,30,'#fff');x.save();x.beginPath();x.roundRect(0,0,300,300,30);x.clip();x.fillStyle=bc;x.fillRect(0,0,300,92);x.restore();txt(m,150,64,m.length>5?46:54,fc,{al:'center',w:800});txt(d,150,250,170,N,{al:'center'});x.restore();
+ const j=out(p(t,.2,.35));txt('MOMENT',430,370,58,bc,{a:j,w:800});txt(n+' / 3',430,480,110,bc,{a:j});}
+const S=[
+t=>{x.fillStyle=N;x.fillRect(0,0,1080,1920);conf(t+3,46);
+ rr(50,330,900,1010,44,N);
+ txt('2026',75,640,356,O,{s:1+.05*(1-out(p(t,0,.4)))});
+ txt('3 moments où',80,800,92,'#fff',{w:800});txt('les Éléphants',80,915,92,'#fff',{w:800});txt('nous ont fait',80,1030,92,'#fff',{w:800});
+ const k=p(t,.9,.3);if(k>0)txt('VIBRER',80,1235,212,Y,{a:out(k),s:1+(1-out(k))*.5});},
+t=>{x.fillStyle=W;x.fillRect(0,0,1080,1920);cal(1,'4','JUIN',t,G,'#fff');
+ const k=out(p(t,.3,.4));x.save();x.globalAlpha=k;x.translate(0,(1-k)*60);rr(80,640,860,400,34,N);
+ txt('FRANCE',285,735,52,'#fff',{al:'center',w:800});txt("CÔTE D’IVOIRE",715,735,46,Y,{al:'center',w:800});
+ const f=t<.9?[0,0]:t<1.4?[1,0]:t<1.9?[1,1]:[1,2],h=[.9,1.4,1.9].reduce((m,q)=>t>=q&&t-q<.3?1-(t-q)/.3:m,0);
+ x.textBaseline='alphabetic';txt(''+f[0],285,970,240,'#fff',{al:'center'});txt('–',500,950,150,'#fff',{al:'center',w:700});txt(''+f[1],715,970,240+(t>=1.4?h*50:0),O,{al:'center'});x.restore();
+ rise('Première victoire',80,1190,88,N,t,2.3);rise("de l’histoire",80,1295,88,N,t,2.4);rise('contre les Bleus',80,1400,88,G,t,2.5);},
+t=>{x.fillStyle=O;x.fillRect(0,0,1080,1920);cal(2,'25','JUIN',t,N,'#fff');
+ rise('Coupe du monde',80,690,90,N,t,.25);
+ ['2006','2010','2014'].forEach((y,i)=>{const s=.55+i*.3,k=out(p(t,s,.3));if(k<=0)return;x.globalAlpha=k;rr(80,740+i*112,860,96,24,'rgba(16,35,28,.16)');x.globalAlpha=1;txt(y,120,808+i*112,58,N,{a:k});txt('Phase de groupes',905,806+i*112,48,N,{a:k,al:'right',w:700});});
+ const k=back(p(t,1.6,.45));if(k>0){x.save();x.translate(510,1165);x.scale(k,k);rr(-430,-85,860,170,30,G);txt('2026',-395,30,86,'#fff');txt('16es de finale',400,24,60,'#fff',{al:'right',w:800});x.restore();}
+ rise('Une première dans',80,1370,76,N,t,2.3);rise('l’histoire du pays',80,1465,76,N,t,2.4);},
+t=>{x.fillStyle=G;x.fillRect(0,0,1080,1920);
+ x.save();x.translate(540,1000);x.rotate(t*.12);x.fillStyle='rgba(255,255,255,.06)';for(let i=0;i<14;i++){x.rotate(Math.PI/7);x.beginPath();x.moveTo(0,0);x.lineTo(-130,-1500);x.lineTo(130,-1500);x.fill();}x.restore();
+ cal(3,'2','DÉCEMBRE',t,Y,N);
+ rise('Yan Diomandé',80,720,116,'#fff',t,.3);rise('20 ans',80,830,80,Y,t,.5);
+ const k=back(p(t,.95,.45));if(k>0){x.save();x.translate(510,1080);x.scale(k,k);rr(-430,-180,860,360,36,N);
+  x.fillStyle=Y;x.beginPath();for(let i=0;i<10;i++){const r=i%2?46:108,q=-Math.PI/2+i*Math.PI/5;x.lineTo(-285+r*Math.cos(q),8+r*Math.sin(q));}x.closePath();x.fill();
+  txt('Meilleur',-135,-60,74,'#fff');txt('jeune joueur',-135,25,74,'#fff');txt('africain 2026',-135,110,74,Y);x.restore();}
+ rise('Sacré aux CAF Awards, à Lagos',80,1370,50,'#fff',t,1.7,{w:700});},
+t=>{x.fillStyle=N;x.fillRect(0,0,1080,1920);
+ rise('Ton moment',80,400,116,'#fff',t,0);rise('préféré ?',80,525,116,Y,t,.08);
+ [['1','France battue',W,N],['2','16es du Mondial',O,N],['3','Diomandé sacré',G,'#fff']].forEach(([n,l,b,f],i)=>{const k=out(p(t,.35+i*.2,.35)),h=1+.02*Math.sin(t*6-i*1.2);if(k<=0)return;x.save();x.globalAlpha=k;x.translate(510+(1-k)*200,700+i*200);x.scale(h,h);rr(-430,-82,860,164,34,b);txt(n,-370,44,124,f,{al:'center'});txt(l,-285,23,66,f,{w:800});x.restore();});
+ rise('Écris 1, 2 ou 3 👇',80,1340,82,'#fff',t,1.3);
+ rise('Sources : FFF, Pulse.ci, Afrik.com',80,1430,38,'rgba(255,255,255,.75)',t,1.6,{w:600});}];
+const COL=[N,W,O,G,N];
+window.draw=T=>{let i=0;while(i<4&&T>=CUT[i+1]-1e-6)i++;const t=T-CUT[i];S[i](t);
+ if(i&&t<.25){x.fillStyle=COL[i-1];const k=out(t/.25);x.fillRect(0,0,1080,1920*(1-k));}};
+window.grab=T=>{draw(T);return c.toDataURL('image/jpeg',.92)};
+</script>

@@ -1,0 +1,6 @@
+# Journal des publications
+
+| Date | Format | Sujet | Sources | Fichier |
+| --- | --- | --- | --- | --- |
+| 2026-12-25 | A | Éléphants : plus forte progression africaine au classement FIFA | beninwebtv.com, foot-africa.com, ami-sportif.com, afriqueinfos.net | 2026-12-25-elephants-fifa.mp4 |
+| 2026-12-25 | A | Bilan 2026 : 3 moments des Éléphants (France 1-2, 16es du Mondial, Diomandé aux CAF Awards) | fff.fr, koaci.com, pulse.ci, allafrica.com, afrik.com, ouestaf.com | 2026-12-25-bilan-2026-elephants.mp4 |
