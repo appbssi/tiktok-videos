@@ -11,7 +11,7 @@ with sync_playwright() as p:
     if sys.argv[1]=='s':
         for t in map(float,sys.argv[2:]): open(f's_{t:05.2f}.jpg','wb').write(J(g,t))
     else:
-        cut=[0,135,300,465,630,810,1050]
+        cut=[0,144,315,495,663,867,1173]
         for i in map(int,sys.argv[2:]):
             f=subprocess.Popen(f'ffmpeg -y -v error -f image2pipe -framerate 30 -c:v mjpeg -i - -c:v libx264 -crf 18 -preset veryfast -threads 1 -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 t{i}.mp4',shell=True,stdin=subprocess.PIPE)
             for n in range(cut[i],cut[i+1]): f.stdin.write(J(g,n/30))

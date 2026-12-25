@@ -1,7 +1,7 @@
 <!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1080 height=1920></canvas><script>
 const c=document.getElementById('c'),x=c.getContext('2d',{willReadFrequently:true}),F='Montserrat';
-const CUT=[0,4.5,10,15.5,21,27,35];
-const HIT=[.15,.55,.95,2.15,2.55,2.95,  12.3,12.8,14.3,14.8,  15.8,16.4,17.8,18.4,19.4,19.9, 24.6,25.1,25.6];
+const CUT=[0,4.8,10.5,16.5,22.1,28.9,39.1];
+const HIT=[.05,.35,.65,3.15, 14,14.3, 16.8,17.4,18.8,19.4,20.9,21.4, 27.2,27.7,28.2];
 const cl=v=>Math.max(0,Math.min(1,v)),p=(t,s,d)=>cl((t-s)/d),out=v=>1-Math.pow(1-v,3),back=v=>{const k=1.5;return 1+(k+1)*Math.pow(v-1,3)+k*Math.pow(v-1,2)};
 const ember='#FFB23E',ivory='#FFF3DC',ink='#0A0B1E';
 let T=0;const pulse=()=>HIT.reduce((m,h)=>T>=h&&T-h<.45?Math.max(m,1-(T-h)/.45):m,0);
@@ -43,13 +43,13 @@ function ep(){rr(80,215,260,64,32,ember);txt('ÉPISODE 1',210,259,36,ink,{al:'ce
 function village(t,lit){sky(t);moon(800,900,95);hill(1210,'#33214F',.4,34);hut(190,1260,.8,0,t);hut(640,1250,.7,0,t);hill(1290,'#21183F',2,26);baobab(945,1400,.95);hut(330,1420,1.15,lit,t);hill(1430,'#130F2B',1,16);}
 const S=[
 t=>{cam(540,1300,1.02+t*.025,()=>{sky(t);moon(540,1010,250);hill(1430,'#21183F',1.2,26);baobab(1000,1540,1);hill(1530,'#130F2B',.3,14);drum(540,1600,1.12,pulse());flies(t,10,1250,1600);});shade();ep();
- txt('Ce tam-tam joue',80,400,96,ivory);const k=p(t,.0,.3);txt('TOUT SEUL.',80,528,132,ember,{w:900,s:1+.03*pulse()});lines(['Chaque nuit, à minuit.'],640,66,t,1.8);},
+ txt('Ce tam-tam joue',80,400,96,ivory);const k=p(t,.0,.3);txt('TOUT SEUL.',80,528,132,ember,{w:900,s:1+.03*pulse()});lines(['Chaque nuit, à minuit.'],640,66,t,3.2);},
 t=>{cam(330,1300,1+t*.03,()=>{village(t,0);drum(620,1500,.36,0);flies(t,12,1150,1600);});shade();ep();
- lines(['Au village de Zanoua,','personne n’ose','l’approcher.'],390,80,t,.1);lines([['Son joueur a disparu',ember],['il y a 7 ans.',ember]],715,72,t,2.4);},
+ lines(['Au village de Zanoua,','personne n’ose','l’approcher.'],390,80,t,.1);lines([['Son joueur a disparu',ember],['il y a 7 ans.',ember]],715,72,t,3.1);},
 t=>{cam(330,1350,1.25+t*.03,()=>{village(t,1);drum(690,1500,.42,pulse());awa(395,1500,.62,{});flies(t,8,1150,1600);});shade();ep();
- lines(['Mais cette nuit,',['la petite Awa',ember],'se réveille.'],390,86,t,.1);lines(['Elle reconnaît','ce qu’il frappe…'],730,72,t,2.5);},
+ lines(['Mais cette nuit,',['une petite fille, Awa,',ember],'se réveille.'],390,76,t,.1);lines(['Elle reconnaît','ce qu’il frappe…'],700,72,t,3.9);},
 t=>{const pu=pulse();cam(540,1300,1.05+pu*.02,()=>{const g=x.createRadialGradient(540,1050,50,540,1050,1300);g.addColorStop(0,'#A23A3E');g.addColorStop(.5,'#4B1F55');g.addColorStop(1,'#0D0B28');x.fillStyle=g;x.fillRect(-50,-50,1200,2020);hill(1560,'#130F2B',.5,12);drum(540,1640,1.35,pu);});ep();
- const t1=[[.3,.9],[2.3,2.9],[3.9,4.4]];let n=-1;t1.forEach((q,i)=>{if(t>=q[0])n=i;});
+ const t1=[[.3,.9],[2.3,2.9],[4.4,4.9]];let n=-1;t1.forEach((q,i)=>{if(t>=q[0])n=i;});
  if(n>=0){const q=t1[n],a=out(p(t,q[0],.12)),b=out(p(t,q[1],.12));txt('A',80,670,312,ivory,{w:900,a,s:1+.25*(1-a)});if(b>0)txt('WA',314,670,312,ember,{w:900,a:b,s:1+.2*(1-b)});}
  lines(['Son prénom.'],850,92,t,3.1);},
 t=>{const pu=pulse();cam(640,1400,1+t*.035,()=>{const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#0B0D2A');g.addColorStop(.7,'#2A2160');x.fillStyle=g;x.fillRect(0,0,1080,1920);sky(t);hill(1180,'#21183F',1.4,20);x.fillStyle='#1A1433';x.fillRect(0,1240,1080,700);
@@ -61,8 +61,8 @@ t=>{const pu=pulse();cam(640,1400,1+t*.035,()=>{const g=x.createLinearGradient(0
  lines(['Sous le tam-tam :',['une trappe.',ember]],400,92,t,.1);lines(['Et quelqu’un frappe…',['de l’autre côté.',ember]],680,76,t,2.7);},
 t=>{sky(t);hill(1600,'#130F2B',.5,14);drum(870,1800,.5,0);glow(540,1000,900,'rgba(150,60,110,.5)',.7);ep();
  lines(['Que doit faire Awa ?'],400,76,t,0);
- [['A','Ouvrir','la trappe',ember,ink],['B','Réveiller','son grand-père','#4FB7A5',ink]].forEach(([n,l,m,b,f],i)=>{const k=back(p(t,.5+i*.35,.4));if(k<=0)return;const z=k*(1+.015*Math.sin(t*5-i*2));x.save();x.translate(510,640+i*300);x.scale(z,z);rr(-430,-125,860,250,44,b);rr(-395,-90,180,180,90,ink);txt(n,-305,43,124,b,{al:'center',w:900,nosh:1});txt(l,-180,-10,70,f,{nosh:1});txt(m,-180,68,70,f,{nosh:1});x.restore();});
- lines([['C’est TOI qui décides.',ivory]],1200,70,t,1.5);lines(['Écris A ou B en commentaire :','le plus voté devient l’épisode 2.'],1295,48,t,2.1,'#E9D8F0',1.3);}];
+ [['A','Ouvrir','la trappe',ember,ink],['B','Réveiller','son grand-père','#4FB7A5',ink]].forEach(([n,l,m,b,f],i)=>{const k=back(p(t,1.8+i*2.1,.4));if(k<=0)return;const z=k*(1+.015*Math.sin(t*5-i*2));x.save();x.translate(510,640+i*300);x.scale(z,z);rr(-430,-125,860,250,44,b);rr(-395,-90,180,180,90,ink);txt(n,-305,43,124,b,{al:'center',w:900,nosh:1});txt(l,-180,-10,70,f,{nosh:1});txt(m,-180,68,70,f,{nosh:1});x.restore();});
+ lines([['C’est TOI qui décides.',ivory]],1200,70,t,6.4);lines(['Écris A ou B en commentaire :','le plus voté devient l’épisode 2.'],1295,48,t,7.6,'#E9D8F0',1.3);}];
 window.draw=q=>{T=q;let i=0;while(i<5&&q>=CUT[i+1]-1e-6)i++;const t=q-CUT[i];x.globalAlpha=1;S[i](t);const f=i?1-p(t,0,.3):0,e=i<5?p(q,CUT[i+1]-.2,.2):0;if(f+e>0){x.fillStyle=`rgba(5,5,18,${Math.max(f,e)})`;x.fillRect(0,0,1080,1920);}};
 window.grab=q=>{draw(q);return c.toDataURL('image/jpeg',.92)};
 </script>

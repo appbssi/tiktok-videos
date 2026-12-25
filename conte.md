@@ -9,3 +9,5 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 | 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | à relever |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
+
+Narration : voix de synthèse française « ff_siwis » (Kokoro v1.0, Apache 2.0 ; données SIWIS, CC BY 4.0). Même voix pour tous les épisodes. Script : modele/voix/voix.py ; mixage voix + ambiance : modele/conte/music.py.
