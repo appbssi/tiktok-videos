@@ -6,7 +6,7 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 
 | Épisode | Résumé | Choix proposé | Résultat du vote |
 | --- | --- | --- | --- |
-| 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | à relever |
+| 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | à relever le 26 décembre au matin |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
 
