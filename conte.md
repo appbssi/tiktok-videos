@@ -6,8 +6,13 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 
 | Épisode | Résumé | Choix proposé | Résultat du vote |
 | --- | --- | --- | --- |
-| 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | à relever le 26 décembre au matin |
+| 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | B (1 vote clair : A 0, B 1) |
+| 2 | Awa court chez son grand-père, qui l'attendait, une clé brillante à la main. Il écoute les coups et sourit : ce rythme est celui de son frère, le joueur disparu. | A : ouvrir la trappe avec la clé / B : répondre sur le tam-tam | à relever le 27 décembre au matin |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
 
 Narration : voix de synthèse française « ff_siwis » (Kokoro v1.0, Apache 2.0 ; données SIWIS, CC BY 4.0). Même voix pour tous les épisodes. Script : modele/voix/voix.py ; mixage voix + ambiance : modele/conte/music.py.
+
+Légende de l'épisode 2 : « Vous avez choisi : réveiller le grand-père ! Et il sait qui frappe sous le tam-tam… 🗝️🥁 Épisode 2. A : ouvrir la trappe avec la clé, ou B : répondre sur le tam-tam ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode2 »
+
+À partir de l'épisode 2 : un dossier modele/conte/episode-N (scenes.js, build.py, film.py, music.py, narration.json). Dans la narration, écrire « ritme » pour que la voix prononce bien « rythme ».
