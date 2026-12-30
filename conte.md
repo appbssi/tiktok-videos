@@ -9,8 +9,9 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 | 1 | Le tam-tam frappe le prénom d'Awa. Dessous, une trappe éclairée ; quelqu'un frappe de l'autre côté. | A : ouvrir la trappe / B : réveiller son grand-père | B (1 vote clair : A 0, B 1) |
 | 2 | Awa court chez son grand-père, qui l'attendait, une clé brillante à la main. Il écoute les coups et sourit : ce rythme est celui de son frère, le joueur disparu. | A : ouvrir la trappe avec la clé / B : répondre sur le tam-tam | B (1 vote clair : A 0, B 1) |
 | 3 | Awa frappe trois coups. Silence, puis cent tam-tams répondent sous la terre et la trappe s'ouvre toute seule : dessous, un ciel étoilé et un escalier de lumière. Tout en bas, le joueur appelle : « Mon frère ! Aide-moi à rentrer ! » | A : descendre avec le grand-père / B : jouer encore pour guider le joueur | aucun vote relevé le 28/12 à 20 h 35 ; suite choisie par l'auteur : A |
-| 4 | Awa et son grand-père descendent, et l'escalier de lumière s'éteint derrière eux, marche après marche. Ils trouvent le joueur, disparu depuis 7 ans : il n'a pas vieilli d'un seul jour. | A : courir vers le joueur / B : rallumer l'escalier | aucun vote relevé le 29/12 à 20 h 36 ; suite choisie par l'auteur : A |
-| 5 | Awa et son grand-père rejoignent le joueur, mais il ne reconnaît pas son propre frère. Sept ans ont passé au village ; pour lui, une seule nuit. | A : lui dire la vérité / B : jouer leur rythme d'enfance | à relever le 30 décembre au soir |
+| 4 | Awa et son grand-père descendent, et l'escalier de lumière s'éteint derrière eux, marche après marche. Ils trouvent le joueur, disparu depuis 7 ans : il n'a pas vieilli d'un seul jour. | A : courir vers le joueur / B : rallumer l'escalier | aucun vote relevé le 29/12 à 20 h 36 ; suite choisie par l'auteur : A (1 vote A visible après coup, le 30/12) |
+| 5 | Awa et son grand-père rejoignent le joueur, mais il ne reconnaît pas son propre frère. Sept ans ont passé au village ; pour lui, une seule nuit. | A : lui dire la vérité / B : jouer leur rythme d'enfance | A (1 vote clair : A 1, B 0) |
+| 6 | Le joueur apprend la vérité et veut rentrer chez lui. Mais s'il arrête de jouer, les étoiles s'éteignent : seul son tam-tam éclaire l'escalier du retour, au bout duquel on voit le village. | A : Awa joue à sa place / B : appeler le village | à relever le 31 décembre au soir |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
 
@@ -27,3 +28,7 @@ Légende de l'épisode 4 : « L'escalier de lumière s'éteint derrière Awa… 
 Depuis l'épisode 4 : format 15 à 20 s, accroche et question A/B dès les premières secondes. Partir de modele/conte/episode-4 (personnages papiUp, young, cartes card, escalier stairs ; reprend aussi les fonctions de episode-3).
 
 Légende de l'épisode 5 : « Son propre frère ne le reconnaît pas… car pour lui, une seule nuit a passé 😮🌙 Épisode 5. A : lui dire la vérité, ou B : jouer leur rythme d'enfance ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode5 »
+
+Légende de l'épisode 6 : « Vous avez choisi : lui dire la vérité ! Il veut rentrer… mais s'il arrête de jouer, les étoiles s'éteignent 😮🌌 Épisode 6. A : Awa joue à sa place, ou B : appeler le village ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode6 »
+
+Épisode 7 = dernier épisode : vraie fin, et la question A/B du début et de la fin porte sur le thème du conte suivant. Réutilisables depuis l'épisode 6 : home (village dans la lune), bigStars et dim (étoiles qui s'éteignent).

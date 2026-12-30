@@ -9,3 +9,4 @@
 | 2026-12-27 | C | Conte « Le tam-tam de minuit », épisode 3 | histoire originale | 2026-12-27-conte-tam-tam-de-minuit-episode-3.mp4 |
 | 2026-12-28 | C | Conte « Le tam-tam de minuit », épisode 4 (format 15-20 s) | histoire originale | 2026-12-28-conte-tam-tam-de-minuit-episode-4.mp4 |
 | 2026-12-29 | C | Conte « Le tam-tam de minuit », épisode 5 (format 15-20 s) | histoire originale | 2026-12-29-conte-tam-tam-de-minuit-episode-5.mp4 |
+| 2026-12-30 | C | Conte « Le tam-tam de minuit », épisode 6 (format 15-20 s) | histoire originale | 2026-12-30-conte-tam-tam-de-minuit-episode-6.mp4 |
