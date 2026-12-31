@@ -11,7 +11,8 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 | 3 | Awa frappe trois coups. Silence, puis cent tam-tams répondent sous la terre et la trappe s'ouvre toute seule : dessous, un ciel étoilé et un escalier de lumière. Tout en bas, le joueur appelle : « Mon frère ! Aide-moi à rentrer ! » | A : descendre avec le grand-père / B : jouer encore pour guider le joueur | aucun vote relevé le 28/12 à 20 h 35 ; suite choisie par l'auteur : A |
 | 4 | Awa et son grand-père descendent, et l'escalier de lumière s'éteint derrière eux, marche après marche. Ils trouvent le joueur, disparu depuis 7 ans : il n'a pas vieilli d'un seul jour. | A : courir vers le joueur / B : rallumer l'escalier | aucun vote relevé le 29/12 à 20 h 36 ; suite choisie par l'auteur : A (1 vote A visible après coup, le 30/12) |
 | 5 | Awa et son grand-père rejoignent le joueur, mais il ne reconnaît pas son propre frère. Sept ans ont passé au village ; pour lui, une seule nuit. | A : lui dire la vérité / B : jouer leur rythme d'enfance | A (1 vote clair : A 1, B 0) |
-| 6 | Le joueur apprend la vérité et veut rentrer chez lui. Mais s'il arrête de jouer, les étoiles s'éteignent : seul son tam-tam éclaire l'escalier du retour, au bout duquel on voit le village. | A : Awa joue à sa place / B : appeler le village | à relever le 31 décembre au soir |
+| 6 | Le joueur apprend la vérité et veut rentrer chez lui. Mais s'il arrête de jouer, les étoiles s'éteignent : seul son tam-tam éclaire l'escalier du retour, au bout duquel on voit le village. | A : Awa joue à sa place / B : appeler le village | aucun vote relevé le 31/12 à 20 h 36 ; suite choisie par l'auteur : B |
+| 7 (fin) | Tout le village joue du tam-tam et les étoiles se rallument. Le joueur, perdu depuis 7 ans, remonte l'escalier de lumière avec son frère et Awa. Son tam-tam ne jouera plus jamais seul. Fin du conte. | Conte suivant : A : la pirogue volante / B : la ville invisible | à relever le 1er janvier 2027 au soir |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
 
@@ -32,3 +33,9 @@ Légende de l'épisode 5 : « Son propre frère ne le reconnaît pas… car pour
 Légende de l'épisode 6 : « Vous avez choisi : lui dire la vérité ! Il veut rentrer… mais s'il arrête de jouer, les étoiles s'éteignent 😮🌌 Épisode 6. A : Awa joue à sa place, ou B : appeler le village ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode6 »
 
 Épisode 7 = dernier épisode : vraie fin, et la question A/B du début et de la fin porte sur le thème du conte suivant. Réutilisables depuis l'épisode 6 : home (village dans la lune), bigStars et dim (étoiles qui s'éteignent).
+
+Légende de l'épisode 7 : « Tout le village joue… et les étoiles se rallument ! 🥁✨ Épisode 7, la fin du Tam-tam de minuit. Prochain conte, A : la pirogue volante, ou B : la ville invisible ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode7 »
+
+# Conte suivant (épisode 1 le 1er janvier 2027)
+
+Le vote de l'épisode 7 décide du thème : A = la pirogue volante, B = la ville invisible. Nouvel univers et nouveaux personnages originaux ; la numérotation repart à l'épisode 1. Réutilisables depuis modele/conte/episode-7/scenes.js : pirogue (pirogue volante), ghost (ville invisible en pointillés), vil (villageois au tam-tam), walker (personnage debout).
