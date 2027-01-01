@@ -12,7 +12,7 @@ Ton : mystère et émerveillement, jamais d'horreur. Prévu en 7 épisodes envir
 | 4 | Awa et son grand-père descendent, et l'escalier de lumière s'éteint derrière eux, marche après marche. Ils trouvent le joueur, disparu depuis 7 ans : il n'a pas vieilli d'un seul jour. | A : courir vers le joueur / B : rallumer l'escalier | aucun vote relevé le 29/12 à 20 h 36 ; suite choisie par l'auteur : A (1 vote A visible après coup, le 30/12) |
 | 5 | Awa et son grand-père rejoignent le joueur, mais il ne reconnaît pas son propre frère. Sept ans ont passé au village ; pour lui, une seule nuit. | A : lui dire la vérité / B : jouer leur rythme d'enfance | A (1 vote clair : A 1, B 0) |
 | 6 | Le joueur apprend la vérité et veut rentrer chez lui. Mais s'il arrête de jouer, les étoiles s'éteignent : seul son tam-tam éclaire l'escalier du retour, au bout duquel on voit le village. | A : Awa joue à sa place / B : appeler le village | aucun vote relevé le 31/12 à 20 h 36 ; suite choisie par l'auteur : B |
-| 7 (fin) | Tout le village joue du tam-tam et les étoiles se rallument. Le joueur, perdu depuis 7 ans, remonte l'escalier de lumière avec son frère et Awa. Son tam-tam ne jouera plus jamais seul. Fin du conte. | Conte suivant : A : la pirogue volante / B : la ville invisible | à relever le 1er janvier 2027 au soir |
+| 7 (fin) | Tout le village joue du tam-tam et les étoiles se rallument. Le joueur, perdu depuis 7 ans, remonte l'escalier de lumière avec son frère et Awa. Son tam-tam ne jouera plus jamais seul. Fin du conte. | Conte suivant : A : la pirogue volante / B : la ville invisible | aucun vote relevé le 01/01 à 20 h 35 ; thème choisi par l'auteur : A, la pirogue volante |
 
 Légende de l'épisode 1 : « Ce tam-tam joue tout seul, chaque nuit, à minuit… 🌙🥁 Que doit faire Awa ? Écris A ou B : c'est toi qui décides de la suite ! 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
 
@@ -39,3 +39,17 @@ Légende de l'épisode 7 : « Tout le village joue… et les étoiles se rallume
 # Conte suivant (épisode 1 le 1er janvier 2027)
 
 Le vote de l'épisode 7 décide du thème : A = la pirogue volante, B = la ville invisible. Nouvel univers et nouveaux personnages originaux ; la numérotation repart à l'épisode 1. Réutilisables depuis modele/conte/episode-7/scenes.js : pirogue (pirogue volante), ghost (ville invisible en pointillés), vil (villageois au tam-tam), walker (personnage debout).
+
+# La pirogue volante (conte original, participatif, depuis le 1er janvier 2027)
+
+Univers : un village de pêcheurs imaginaire, sur pilotis, au bord d'une lagune au coucher du soleil.
+Personnages : Yao, jeune garçon curieux (tunique jaune, short bleu) ; un petit nuage timide, tombé du ciel ; la pirogue turquoise à bande rouge et losanges dorés.
+Ton : émerveillement, tendresse, un peu d'humour. Prévu en 7 épisodes environ, avec une vraie fin.
+
+| Épisode | Résumé | Choix proposé | Résultat du vote |
+| --- | --- | --- | --- |
+| 1 | La pirogue de Yao sort de l'eau et s'envole ; il la tient par la corde. Sous un panier, quelqu'un se cache : un petit nuage tombé du ciel, qui veut rentrer chez lui. | A : monter à bord avec le nuage / B : retenir la pirogue | à relever le 2 janvier 2027 au soir |
+
+Légende de l'épisode 1 : « La pirogue de Yao s'envole… et quelqu'un se cache dedans ! 🛶☁️ Nouveau conte, épisode 1. A : monter à bord avec le petit nuage, ou B : retenir la pirogue ? Écris A ou B 👇 #Conte #Histoire #CotedIvoire #Mystere #Episode1 »
+
+Modèle : modele/conte/pirogue/episode-1 (scenes.js : lagoon, dock, hull, rope, yao, cloud, basket, held ; build.py, film.py, music.py, narration.json).
